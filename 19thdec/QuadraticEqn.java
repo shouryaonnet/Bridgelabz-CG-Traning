@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class q6 {
+public class QuadraticEqn {
     public static void main(String[] args) {
         Scanner sc=new Scanner(System.in);
         System.out.print("Enter value of a: ");
