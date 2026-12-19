@@ -1,8 +1,14 @@
+import java.util.Scanner;
 public class q5 {
     public static void main(String[] args) {
-        int score=780;
-        double income=900000;
-        double debtRatio=32;
+        Scanner sc=new Scanner(System.in);
+        System.out.print("Enter Credit Score: ");
+        int score=sc.nextInt();
+        System.out.print("Enter Annual Income: ");
+        double income=sc.nextDouble();
+
+        System.out.print("Enter Debt Ratio (%): ");
+        double debtRatio=sc.nextDouble();
 
         String decision;
 
@@ -18,7 +24,7 @@ public class q5 {
         else {
             decision="Manual Review";
         }
-
         System.out.println("Loan Decision: "+decision);
+        sc.close();
     }
 }
